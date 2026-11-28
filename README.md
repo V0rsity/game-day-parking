@@ -21,6 +21,13 @@ As a commuter at Purdue University, I park in the Ross-Ade Stadium parking lot, 
 - **Data Storage:** Flask sessions
 - **External tools:** ESPN public API (site.api.espn.com/apis/site/v2)
 
+## Prerequisites
+
+- [Python 3.13+](https://www.python.org/downloads/) (May work with older versions)
+- pip (included with most Python installations)
+- Git (to clone the repository)
+- An internet connection (the app fetches live schedules from ESPN)
+
 ## Setup
 
 ```bash
@@ -31,14 +38,35 @@ pip install -r requirements.txt
 
 ## Usage
 
+1. Run the following command in the terminal
 ```bash
 python run.py
 ```
 
+2. View the application at http://localhost:8080, as seen below
+
+![Example screen](/app-screenshots/example-screen.png)
+
+3. Courses can be added using the course form.
+
+![Course form](/app-screenshots/course-form.png)
+
+4. They are then viewed on the course list.
+
+![Course list](/app-screenshots/course-list.png)
+
+5. The games list shows any courses that may conflict with the game's tow time, marked by likelihood of a conflict.
+
+![Games list](/app-screenshots/games-list.png)
+
+## Web Hosting
+
+Purdue Game Day Parking can be used online at https://purdue-gameday-parking.vercel.app
+
 ## Roadmap
 
 - [x] Frontend + Mobile design
-- [ ] Web hosting
+- [x] Web hosting
 - [ ] Exclude games on class breaks
 - [ ] View exam conflicts
 - [ ] Include Friday football games
