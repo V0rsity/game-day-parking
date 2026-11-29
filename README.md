@@ -63,6 +63,8 @@ python run.py
 
 Purdue Game Day Parking can be used online at https://purdue-gameday-parking.vercel.app
 
+**A note on web hosting:** I wrote a Dockerfile to be used on Vercel because their default Flask build required all static assets to be in the /public directory instead of the /static directory. I wanted to keep the assets in /static so *python run.py* would work as normal. I chose Vercel because it is something I am familiar with.
+
 ## Roadmap
 
 - [x] Frontend + Mobile design
@@ -71,6 +73,10 @@ Purdue Game Day Parking can be used online at https://purdue-gameday-parking.ver
 - [ ] View exam conflicts
 - [ ] Include Friday football games
 - [ ] Select courses from Purdue course catalogue (api.purdue.io)
+
+## Video Demo
+
+https://www.youtube.com/watch?v=CF0qlBWeHJM
 
 ## Author
 
